@@ -5,5 +5,5 @@
 * TBD
 
 # Shared Resources
-* [Common Foler](https://drive.google.com/drive/u/0/folders/1z7-MgMeI_9YSh57bKo_lbpW_8NOLpbbo)
+* [Common Folder](https://drive.google.com/drive/u/0/folders/1z7-MgMeI_9YSh57bKo_lbpW_8NOLpbbo)
 * [Link to Proposal](https://www.overleaf.com/13843972gprkhwbjyzfv)
